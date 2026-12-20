@@ -1,0 +1,8 @@
+binary sha256 2a878a0597305a8df8b39367fe2fca99a4ead075f5a582b45927c87d3e080099
+Kiro Crew 0.16.1 GooseAcpClient 1.64.0 ['off', 'low', 'high', 'xhigh']
+level low accepted True applied True readback low
+{"at": "2026-12-20T15:53:18", "endpoint": "/v1/chat/completions", "status": 200, "model": "qwen4:128k", "tools": 0, "reasoning_effort": "none", "reasoning_chars": 0}
+{"at": "2026-12-20T15:53:37", "endpoint": "/v1/chat/completions", "status": 200, "model": "qwen4:128k", "tools": 97, "reasoning_effort": "low", "reasoning_chars": 0}
+{"at": "2026-12-20T15:53:40", "endpoint": "/v1/chat/completions", "status": 200, "model": "qwen4:128k", "tools": 97, "reasoning_effort": "low", "reasoning_chars": 465}
+correct answer True
+PASS
