@@ -1,0 +1,40 @@
+=== stable ===
+{'name': 'goose', 'version': '1.64.0'}
+session/new  ['off'] off
+session/set_config_option qwen4:128k ['off'] off
+session/set_config_option xhigh ['off'] off
+HTTP 200 /v1/chat/completions qwen4:128k none tools 0
+HTTP 200 /v1/chat/completions qwen4:128k high tools 17
+session/set_config_option high ['off'] off
+HTTP 200 /v1/chat/completions qwen4:128k none tools 0
+HTTP 200 /v1/chat/completions qwen4:128k high tools 17
+session/set_config_option off ['off'] off
+HTTP 200 /v1/chat/completions qwen4:128k none tools 0
+HTTP 200 /v1/chat/completions qwen4:128k none tools 17
+session/set_config_option qwen3.6:128k ['off'] off
+=== patched ===
+{'name': 'goose', 'version': '1.64.0'}
+session/new  ['off', 'low', 'high', 'xhigh'] high
+session/set_config_option qwen4:128k ['off', 'low', 'high', 'xhigh'] high
+session/set_config_option xhigh ['off', 'low', 'high', 'xhigh'] xhigh
+HTTP 200 /v1/chat/completions qwen4:128k none tools 0
+HTTP 200 /v1/chat/completions qwen4:128k xhigh tools 10
+session/set_config_option high ['off', 'low', 'high', 'xhigh'] high
+HTTP 200 /v1/chat/completions qwen4:128k none tools 0
+HTTP 200 /v1/chat/completions qwen4:128k high tools 10
+session/set_config_option off ['off', 'low', 'high', 'xhigh'] off
+HTTP 200 /v1/chat/completions qwen4:128k none tools 0
+HTTP 200 /v1/chat/completions qwen4:128k none tools 10
+session/set_config_option qwen3.6:128k ['off', 'high'] off
+=== kiro ===
+client GooseAcpClient version 1.64.0 levels ['off', 'low', 'high', 'xhigh']
+xhigh accepted True
+xhigh sent True
+readback [('model', 'qwen4:128k'), ('thinking_effort', 'xhigh')]
+HTTP 200 /v1/chat/completions qwen4:128k none tools 0
+HTTP 200 /v1/chat/completions qwen4:128k xhigh tools 97
+response length 3
+test result: ok. 19 passed; 0 failed; 0 ignored; 0 measured; 300 filtered out; finished in 0.11s
+test result: ok. 29 passed; 0 failed; 0 ignored; 0 measured; 2242 filtered out; finished in 0.14s
+test result: ok. 25 passed; 0 failed; 0 ignored; 0 measured; 2246 filtered out; finished in 0.13s
+    Finished `dev` profile [unoptimized] target(s) in 42.26s

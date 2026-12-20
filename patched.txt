@@ -1,0 +1,18 @@
+binary sha256 2a878a0597305a8df8b39367fe2fca99a4ead075f5a582b45927c87d3e080099
+Kiro Crew 0.16.1 GooseAcpClient 1.64.0 ['off', 'low', 'high', 'xhigh']
+level xhigh accepted True applied True readback xhigh
+{"at": "2026-12-20T15:27:37", "endpoint": "/v1/chat/completions", "status": 200, "model": "qwen4:128k", "tools": 0, "reasoning_effort": "none", "reasoning_chars": 0}
+{"at": "2026-12-20T15:27:53", "endpoint": "/v1/chat/completions", "status": 200, "model": "qwen4:128k", "tools": 97, "reasoning_effort": "xhigh", "reasoning_chars": 52}
+correct answer True
+level high accepted True applied True readback high
+{"at": "2026-12-20T15:29:02", "endpoint": "/v1/chat/completions", "status": 200, "model": "qwen4:128k", "tools": 0, "reasoning_effort": "none", "reasoning_chars": 0}
+{"at": "2026-12-20T15:29:23", "endpoint": "/v1/chat/completions", "status": 200, "model": "qwen4:128k", "tools": 97, "reasoning_effort": "high", "reasoning_chars": 29}
+correct answer True
+level off accepted True applied True readback off
+{"at": "2026-12-20T15:29:38", "endpoint": "/v1/chat/completions", "status": 200, "model": "qwen4:128k", "tools": 0, "reasoning_effort": "none", "reasoning_chars": 0}
+{"at": "2026-12-20T15:30:00", "endpoint": "/v1/chat/completions", "status": 200, "model": "qwen4:128k", "tools": 97, "reasoning_effort": "none", "reasoning_chars": 0}
+correct answer True
+level xhigh accepted True applied True readback xhigh
+{"at": "2026-12-20T15:30:11", "endpoint": "/v1/chat/completions", "status": 200, "model": "qwen4:128k", "tools": 97, "reasoning_effort": "xhigh", "reasoning_chars": 69}
+correct answer True
+PASS

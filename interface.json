@@ -1,0 +1,27 @@
+{
+  "build": "fc2d437",
+  "kiro_crew": "0.16.1",
+  "source": "Goose main request logs and matching Ollama access logs, local time",
+  "tests": [
+    {
+      "time": "2026-12-20T15:33:52",
+      "selection": "manual",
+      "model": "qwen4:128k",
+      "reasoning_effort": "xhigh",
+      "thinking_blocks": 48,
+      "ollama": [
+        "[GIN] 2026/12/20 - 15:33:52 | 200 |    6.82s |       127.0.0.1 | POST     \"/v1/chat/completions\""
+      ]
+    },
+    {
+      "time": "2026-12-20T15:36:15",
+      "selection": "inherited",
+      "model": "qwen4:128k",
+      "reasoning_effort": "xhigh",
+      "thinking_blocks": 45,
+      "ollama": [
+        "[GIN] 2026/12/20 - 15:36:15 | 200 |    6.29s |       127.0.0.1 | POST     \"/v1/chat/completions\""
+      ]
+    }
+  ]
+}

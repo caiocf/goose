@@ -1,0 +1,7 @@
+binary sha256 335445e56fb3a4a50f8e6016d3523b180cae8ac2644b081059fec3704990d5f4
+Kiro Crew 0.16.1 GooseAcpClient 1.64.0 ['off']
+level xhigh accepted False applied False readback off
+{"at": "2026-12-20T15:26:38", "endpoint": "/v1/chat/completions", "status": 200, "model": "qwen4:128k", "tools": 0, "reasoning_effort": "none", "reasoning_chars": 0}
+{"at": "2026-12-20T15:26:42", "endpoint": "/v1/chat/completions", "status": 200, "model": "qwen4:128k", "tools": 102, "reasoning_effort": "omitted", "reasoning_chars": 12}
+correct answer True
+PASS
